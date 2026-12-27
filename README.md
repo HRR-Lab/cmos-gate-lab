@@ -34,3 +34,7 @@ Run `node test.cjs` from this directory with Node.js 18 or newer. A failed asser
 - `test.cjs` checks the model using Node’s built-in assertions.
 
 This is an AI-assisted educational reconstruction based on the published project description. The hosted copy embeds the same JavaScript so it can run as a single page.
+
+## Inspect the data
+
+Use **Download CSV** to export 641 voltage samples for the selected input and load. The browser generates the file locally.
